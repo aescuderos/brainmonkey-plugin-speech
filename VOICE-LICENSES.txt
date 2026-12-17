@@ -1,0 +1,10 @@
+Piper and its bundled eSpeak NG engine: GPL-3.0-or-later.
+See deps/piper_tts-*.dist-info/licenses/COPYING.
+
+Spanish es_ES-davefx-medium: CC0 training data.
+https://huggingface.co/rhasspy/piper-voices/tree/main/es/es_ES/davefx/medium
+
+English en_GB-alba-medium: Alba speech corpus, Cassia Valentini-Botinhao and
+Junichi Yamagishi, University of Edinburgh (2019), CC BY 4.0.
+https://doi.org/10.7488/ds/2506
+https://creativecommons.org/licenses/by/4.0/

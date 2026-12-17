@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "speech",
+  "name": "hablar",
+  "label": "Read responses aloud",
+  "capabilities": ["audio_start", "audio_chunk", "audio_finish"]
+}
